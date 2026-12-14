@@ -1,0 +1,9 @@
+media/
+local.json
+*.lock
+.venv/
+__pycache__/
+*.mp4
+*.mp3
+*.wav
+*.env
